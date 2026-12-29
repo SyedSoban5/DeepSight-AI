@@ -1,3 +1,4 @@
+
 # DeepSight AI
 ### Deepfake Image Detection and Investigation System
 
@@ -38,6 +39,7 @@ The application provides image classification, prediction confidence, Grad-CAM e
     ├── requirements.txt
     ├── data_dictionary.md
     ├── experiment_log.csv
+    ├── src/
     ├── notebooks/
     │   └── deepsight_ai_model_training.ipynb
     ├── models/
@@ -71,13 +73,15 @@ Activate it on Windows:
 
     pip install -r requirements.txt
 
-### 4. Add the Trained Model
+### 4. Download the Trained Model
 
-Place the trained model inside the models directory using this filename:
+The trained model is provided separately through GitHub Releases because of its large file size.
 
-    deepfake_detection_recovered.keras
+1. Visit the [DeepSight AI Releases](../../releases/latest) page.
+2. Download `deepfake_detection_recovered.keras`.
+3. Place the downloaded file inside the `models` folder.
 
-The application expects the model at:
+The application expects the following path:
 
     models/deepfake_detection_recovered.keras
 
@@ -92,14 +96,15 @@ The application will open in your browser.
 For a quick demonstration:
 
 1. Install the Python dependencies.
-2. Place the trained model in the models directory.
-3. Run:
+2. Download the trained model from GitHub Releases.
+3. Place the model inside the `models` folder.
+4. Run:
 
        streamlit run app.py
 
-4. Open the Image Investigation page.
-5. Upload JPG, JPEG, PNG, or WEBP images.
-6. Click ANALYZE ALL IMAGES to view predictions and explanations.
+5. Open the Image Investigation page.
+6. Upload JPG, JPEG, PNG, or WEBP images.
+7. Click ANALYZE ALL IMAGES to view predictions and explanations.
 
 The image detection features do not require the local chatbot service to be running.
 
@@ -152,6 +157,9 @@ Refer to `data_dictionary.md` for dataset information.
 ## Documentation
 
 - `notebooks/`: Model training and experimentation notebook.
+- `models/`: Location for the downloaded trained model.
+- `src/`: Source code directory.
+- `utils/`: Utility modules.
 - `data_dictionary.md`: Dataset description and attributes.
 - `experiment_log.csv`: Training experiment records.
 - `requirements.txt`: Python dependencies.

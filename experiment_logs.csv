@@ -1,0 +1,3 @@
+Experiment_ID,Experiment_Name,Model,Input_Size,Optimizer,Learning_Rate,Batch_Size,Epochs,Dataset,Notes
+EXP-01,Initial Model Training,ResNet50,128x128,Adam,0.0001,32,10,FaceForensics++,Initial training experiment
+EXP-02,Fine-Tuning,ResNet50,128x128,Adam,0.0001,32,10,FaceForensics++,Fine-tuned last 30 layers with early stopping and learning rate reduction
